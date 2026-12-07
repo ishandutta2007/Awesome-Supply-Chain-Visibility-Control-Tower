@@ -141,55 +141,55 @@
   <!-- Foreground: Title and Subtitle (always on top, never hidden) -->
   <g font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, system-ui, sans-serif">
     <!-- Title -->
-    <text x="600" y="115" text-anchor="middle" 
-          font-size="42" font-weight="700" 
+    <text x="600" y="108" text-anchor="middle" 
+          font-size="38" font-weight="700" 
           fill="url(#titleGradient)" 
           filter="url(#titleGlow)"
-          dominant-baseline="middle">
-      Awesome Supply Chain Visibility & Control Tower
+          dominant-baseline="central">
+      Awesome Supply Chain Visibility &amp; Control Tower
     </text>
     
     <!-- Subtitle -->
-    <text x="600" y="165" text-anchor="middle" 
+    <text x="600" y="158" text-anchor="middle" 
           font-size="18" font-weight="400" 
           fill="url(#subtitleGradient)"
-          dominant-baseline="middle">
+          dominant-baseline="central">
       Curated SaaS &amp; Open-Source Ecosystem for End-to-End Supply Chain Intelligence
     </text>
     
     <!-- Decorative separator line -->
-    <line x1="450" y1="185" x2="750" y2="185" 
+    <line x1="450" y1="184" x2="750" y2="184" 
           stroke="url(#titleGradient)" stroke-width="2" stroke-linecap="round" opacity="0.6">
       <animate attributeName="x1" values="450;400;450" dur="3s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="750;800;750" dur="3s" repeatCount="indefinite"/>
     </line>
     
     <!-- Tech tags (animated, foreground) -->
-    <g font-size="11" font-weight="500" fill="#8b949e" text-anchor="middle" dominant-baseline="middle">
-      <g transform="translate(320, 220)">
-        <rect x="-35" y="-10" width="70" height="20" rx="10" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9"/>
-        <text x="0" y="0" fill="#58a6ff">📦 Logistics</text>
-        <animate attributeName="opacity" values="0.9;0.6;0.9" dur="2s" repeatCount="indefinite"/>
+    <g font-size="12" font-weight="600" fill="#c9d1d9" text-anchor="middle">
+      <g transform="translate(220, 224)">
+        <rect x="-64" y="-14" width="128" height="28" rx="14" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.92"/>
+        <text x="0" y="0" dy="0.35em" fill="#58a6ff">Logistics &amp; GPS</text>
+        <animate attributeName="opacity" values="0.95;0.65;0.95" dur="2s" repeatCount="indefinite"/>
       </g>
-      <g transform="translate(460, 220)">
-        <rect x="-35" y="-10" width="70" height="20" rx="10" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9"/>
-        <text x="0" y="0" fill="#a371f7">📊 Analytics</text>
-        <animate attributeName="opacity" values="0.9;0.6;0.9" dur="2.5s" repeatCount="indefinite"/>
+      <g transform="translate(410, 224)">
+        <rect x="-64" y="-14" width="128" height="28" rx="14" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.92"/>
+        <text x="0" y="0" dy="0.35em" fill="#a371f7">BI &amp; Analytics</text>
+        <animate attributeName="opacity" values="0.95;0.65;0.95" dur="2.5s" repeatCount="indefinite"/>
       </g>
-      <g transform="translate(600, 220)">
-        <rect x="-35" y="-10" width="70" height="20" rx="10" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9"/>
-        <text x="0" y="0" fill="#f78166">🔮 Predictive</text>
-        <animate attributeName="opacity" values="0.9;0.6;0.9" dur="3s" repeatCount="indefinite"/>
+      <g transform="translate(600, 224)">
+        <rect x="-64" y="-14" width="128" height="28" rx="14" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.92"/>
+        <text x="0" y="0" dy="0.35em" fill="#f78166">Predictive ETAs</text>
+        <animate attributeName="opacity" values="0.95;0.65;0.95" dur="3s" repeatCount="indefinite"/>
       </g>
-      <g transform="translate(740, 220)">
-        <rect x="-35" y="-10" width="70" height="20" rx="10" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9"/>
-        <text x="0" y="0" fill="#3fb950">🌐 Real-time</text>
-        <animate attributeName="opacity" values="0.9;0.6;0.9" dur="2.2s" repeatCount="indefinite"/>
+      <g transform="translate(790, 224)">
+        <rect x="-64" y="-14" width="128" height="28" rx="14" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.92"/>
+        <text x="0" y="0" dy="0.35em" fill="#3fb950">IoT Cold-Chain</text>
+        <animate attributeName="opacity" values="0.95;0.65;0.95" dur="2.2s" repeatCount="indefinite"/>
       </g>
-      <g transform="translate(880, 220)">
-        <rect x="-35" y="-10" width="70" height="20" rx="10" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.9"/>
-        <text x="0" y="0" fill="#d29922">🔗 Integrations</text>
-        <animate attributeName="opacity" values="0.9;0.6;0.9" dur="2.8s" repeatCount="indefinite"/>
+      <g transform="translate(980, 224)">
+        <rect x="-64" y="-14" width="128" height="28" rx="14" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.92"/>
+        <text x="0" y="0" dy="0.35em" fill="#d29922">EDI &amp; Streams</text>
+        <animate attributeName="opacity" values="0.95;0.65;0.95" dur="2.8s" repeatCount="indefinite"/>
       </g>
     </g>
   </g>
