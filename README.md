@@ -1,37 +1,38 @@
 # Awesome-Supply-Chain-Visibility-Control-Tower
 
-## Top Supply Chain Visibility & Control Tower Ecosystem
+![Banner](assets/banner.svg)
 
+## 🌟 Top Supply Chain Visibility & Control Tower Ecosystem
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square" /></a>
+</p>
 
-*Focused on End-to-End Supply Chain Visibility, Real-Time Freight & GPS Tracking, Multi-Tier Inventory Orchestration, IoT Cold-Chain Telemetry & Supply Chain Analytics*
+**Curated List of SaaS Products & Open-Source GitHub Projects** 📦🔍
 
-**Last updated: December 2026**
+*Focused on End-to-End Supply Chain Visibility, Real-Time Freight & GPS Tracking, Multi-Tier Inventory Orchestration, IoT Cold-Chain Telemetry & Supply Chain Analytics* 🚚📊❄️🔗
 
+**Last updated: December 2026** 📅
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Supply Chain Visibility & Control Towers**. These systems provide real-time, end-to-end operational awareness across suppliers, warehouses, carriers, and in-transit shipments—combining predictive ETAs, exception alerting, inventory balancing, and risk mitigation in a unified command center.
+This repository tracks notable **SaaS platforms** ☁️ and **open-source projects** 💻 for **Supply Chain Visibility & Control Towers** 🎯. These systems provide real-time, end-to-end operational awareness across suppliers 🏭, warehouses 📦, carriers 🚛, and in-transit shipments 📍—combining predictive ETAs 🔮, exception alerting ⚠️, inventory balancing ⚖️, and risk mitigation 🛡️ in a unified command center 🖥️.
 
+**Examples** include SAP Supply Chain Control Tower, project44, FourKites, E2open, Kinaxis, Blue Yonder, o9 Solutions, One Network Enterprises, Descartes, and Overhaul (the category leaders) 🏆.
 
+**Open-source emphasis**: Dedicated all-in-one enterprise control towers are rare in open source, so this section is heavily expanded with every major active project for open-source ERP & supply chain suites, real-time GPS/telematics tracking 📡, logistics dispatch engines 🚛, IoT/EDI telemetry ingestion 📡, supply chain optimization solvers 🧮, and control-tower BI dashboards 📈 — ideal for supply chain architects 🏗️, logistics engineers ⚙️, and operations teams 👥.
 
-**Examples** include SAP Supply Chain Control Tower, project44, FourKites, E2open, Kinaxis, Blue Yonder, o9 Solutions, One Network Enterprises, Descartes, and Overhaul (the category leaders).
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites. 🤝
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-**Open-source emphasis**: Dedicated all-in-one enterprise control towers are rare in open source, so this section is heavily expanded with every major active project for open-source ERP & supply chain suites, real-time GPS/telematics tracking, logistics dispatch engines, IoT/EDI telemetry ingestion, supply chain optimization solvers, and control-tower BI dashboards — ideal for supply chain architects, logistics engineers, and operations teams.
+The **global supply chain visibility & control tower market** is estimated at **$1.2–1.8B (2024)** 💰, growing at ~15–18% CAGR 📈 driven by post-pandemic resilience mandates 🛡️, ESG compliance ♻️, and real-time logistics digitization 🌐. The sector is **moderately concentrated**: the top 5 vendors (SAP, project44, FourKites, Kinaxis, Blue Yonder) capture ~55–60% of enterprise spend 💼, but a long tail of 30+ niche players (cold-chain ❄️, last-mile 📦, rail/ocean specialists 🚂⛴️) keeps it from being winner-take-all 🏁. Buyers typically evaluate 3–5 platforms 🔍; switching costs are high once telemetry streams and ERP integrations are embedded 🔗.
 
+---
 
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Sector Overview & Market Dynamics
-
-The **global supply chain visibility & control tower market** is estimated at **$1.2–1.8B (2024)**, growing at ~15–18% CAGR driven by post-pandemic resilience mandates, ESG compliance, and real-time logistics digitization. The sector is **moderately concentrated**: the top 5 vendors (SAP, project44, FourKites, Kinaxis, Blue Yonder) capture ~55–60% of enterprise spend, but a long tail of 30+ niche players (cold-chain, last-mile, rail/ocean specialists) keeps it from being winner-take-all. Buyers typically evaluate 3–5 platforms; switching costs are high once telemetry streams and ERP integrations are embedded.
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) | Description |
 |---------|------------------------|--------------------------|-------------------------------------|-------------|
@@ -46,8 +47,9 @@ The **global supply chain visibility & control tower market** is estimated at **
 | **[Overhaul](https://over-haul.com)** | ~$15,000+/year (per facility/asset) | 30-day trial; up to 100 sensors | Valuation: ~$400M (2022 Series C) | In-transit supply chain visibility, cargo security, and cold-chain risk management platform aggregating sensor telemetry to prevent theft and temperature excursions. |
 | **[One Network Enterprises](https://onenetwork.com)** | ~$50,000+/year (network license) | No free tier; 30-day sandbox | Acquired by Blue Yonder (2023) | Multi-party digital supply chain network offering autonomous control tower agents, real-time inventory visibility, and order-to-delivery orchestration. |
 
+---
 
-## Open-Source GitHub Projects
+## 💻 Open-Source GitHub Projects
 
 | Project | Stars | Description |
 |---------|-------|-------------|
@@ -80,8 +82,9 @@ The **global supply chain visibility & control tower market** is estimated at **
 | **[Smooks](https://github.com/smooks/smooks)** [![GitHub Stars](https://img.shields.io/github/stars/smooks/smooks?style=social&color=white)](https://github.com/smooks/smooks/stargazers) | 421 | Extensible open-source Java framework for processing, transforming, and validating EDI (EDIFACT, X12), XML, and CSV supply chain messages. |
 | **[BOTS Open Source EDI Translator](https://github.com/bots/bots)** [![GitHub Stars](https://img.shields.io/github/stars/bots/bots?style=social&color=white)](https://github.com/bots/bots/stargazers) | 0 | Open-source Electronic Data Interchange (EDI) translator supporting X12, EDIFACT, TRADACOMS, and XML for automated B2B supplier and carrier messaging. |
 
+---
 
-### Additional Strong Open-Source Options
+### 🔧 Additional Strong Open-Source Options
 
 - **[Timefold Solver](https://github.com/timefold/timefold-solver)** — AI constraint solver in Java/Python for optimizing vehicle routing, warehouse scheduling, production planning, and inventory allocation.
 - **[Dolibarr ERP & CRM](https://github.com/dolibarr/dolibarr)** — Lightweight SMB inventory control, supplier orders, shipment tracking, and warehouse management.
@@ -92,11 +95,30 @@ The **global supply chain visibility & control tower market** is estimated at **
 
 **Frameworks for building custom systems**: Combine **OpenBoxes** or **Odoo** (multi-warehouse inventory & order management), **Traccar + ThingsBoard** (live GPS & IoT cold-chain telemetry), **Apache NiFi + Smooks** (EDI & carrier webhook ingestion), **Timefold Solver + Valhalla** (predictive ETAs & route re-optimization), and **Apache Superset + Neo4j** (Control Tower dashboards & supplier risk graphs) for a complete open-source Supply Chain Visibility & Control Tower.
 
+---
 
-
-## How to Contribute
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+
+---
+
+## ⭐ Star History
+
+[![StarHistory Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Supply-Chain-Visibility-Control-Tower&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Supply-Chain-Visibility-Control-Tower&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Supply-Chain-Visibility-Control-Tower&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Supply-Chain-Visibility-Control-Tower&type=date&legend=top-left)
+
+---
+
+## ❤️ Support
+
+Thank you for checking out this curated list! If you found it useful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** to create your own curated list
+- 🔗 **Sharing** with your network
+- ☕ **Buying a coffee** / sponsoring via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this project alive and helps maintain the quality of this resource for the supply chain community! 🙏
